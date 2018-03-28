@@ -4,18 +4,18 @@ Welcome to the **CapsuleTimer** wiki!
 
 ### When we take medicine periodically,
 
-* Taking medicine is too _troublesome_
-
-* _Hard to remember_ to take medicine
-
-* Hard to remember whether we _took medicine or not_
+```
+Taking medicine is too troublesome
+Hard to remember to take medicine
+Hard to remember whether we took medicine or not
+```
 ***
 
 #  _Key Feature_
 
  1. _Notifying_ the time taking medicine 
-     1. alarm selector
-     1. notifying family when you forget to take medicine
+     * alarm selector
+     * notifying family when you forget to take medicine
 
  1. _Searching_ medicine
 
