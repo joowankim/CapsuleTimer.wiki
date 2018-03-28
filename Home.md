@@ -6,7 +6,9 @@ Welcome to the **CapsuleTimer** wiki!
 
 ```
 Taking medicine is too troublesome
+
 Hard to remember to take medicine
+
 Hard to remember whether we took medicine or not
 ```
 ***
