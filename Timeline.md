@@ -1,1 +1,1 @@
-![](https://github.com/kjw217/CapsuleTimer/blob/master/스크린샷%202018-03-27%20오후%208.37.11.png?raw=true)
+![](https://github.com/kjw217/CapsuleTimer/blob/master/스크린샷%202018-04-03%20오후%2010.06.32.png?raw=true)
