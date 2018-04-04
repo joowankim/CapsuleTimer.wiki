@@ -1,4 +1,4 @@
-Welcome to the **CapsuleTimer** wiki!
+Welcome to the _**CapsuleTimer**_ wiki!
 
 > #  _Idea Motivation_
 
