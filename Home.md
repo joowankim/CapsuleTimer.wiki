@@ -11,7 +11,7 @@ Hard to remember lifestyle
 ```
 ***
 
-> #  _Key Feature_
+> # _[Key Features](https://github.com/kjw217/CapsuleTimer/wiki/Features)_
 
  1. _Generating report_
 
