@@ -2,7 +2,7 @@ Welcome to the _**CapsuleTimer**_ wiki!
 
 > #  _Idea Motivation_
 
-### When we take medicine periodically,
+**When we take medicine periodically for longtime,**
 
 ```
 Hard to remember symptoms
