@@ -5,8 +5,9 @@
 
 # 이지성
 * Choice flexible/fixed alarm
+* Integrate report 
 * Final presentation
-* Integrate report
+
 
 # 박성진
 * Searching medicine info
