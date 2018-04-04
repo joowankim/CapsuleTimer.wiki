@@ -1,16 +1,17 @@
 # 김주완
 * Setting alarm
-* Selecting strength
+* Draw graph
+* Show number of remaining medicine
 * Middle presentation
 
 # 이지성
-* Selecting strength
 * Choice flexible/fixed alarm
 * Final presentation
 
 # 박성진
 * Searching medicine info
-* Analyze medicine interval
+* Note function
+* Integrate report
 * Proposal presentation
 ***
 # Common Role
