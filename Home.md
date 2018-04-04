@@ -5,21 +5,15 @@ Welcome to the **CapsuleTimer** wiki!
 ### When we take medicine periodically,
 
 ```
-Taking medicine is too troublesome
+Hard to remember symptoms
 
-Hard to remember to take medicine
-
-Hard to remember whether we took medicine or not
+Hard to remember lifestyle
 ```
 ***
 
 #  _Key Feature_
 
- 1. _Notifying_ the time taking medicine 
-     * alarm selector
-     * notifying family when you forget to take medicine
+ 1. _Generating report
 
- 1. _Searching_ medicine
-
- 1. _Recording_ medicine taking interval
+ 1. Alarm (Automatic / Manually)
 ***
