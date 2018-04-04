@@ -13,7 +13,7 @@ Hard to remember lifestyle
 
 #  _Key Feature_
 
- 1. _Generating report
+ 1. _Generating report_
 
- 1. Alarm (Automatic / Manually)
+ 1. _Alarm_ (Automatic / Manually)
 ***
