@@ -1,8 +1,8 @@
 > # _Key features_
   1. **Generating report**
-      * Draw graph
-      * Take memo
-      * Integrate as report
+      * Draw graph (in widget & app)
+      * Take memo (text & photo)
+      * Integrate as report (diagnosis, send to doctor by email)
 
   1. **Alarm**
       * Select manual/automatic alarm
