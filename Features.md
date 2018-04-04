@@ -1,4 +1,4 @@
-> # Key features
+> # _Key features_
   1. **Generating report**
       * Draw graph
       * Take memo
@@ -8,7 +8,7 @@
       * Time interval is selected from manual alarm
       * Morning medicine time is selected widget input
 
-> # Additional features
+> # _Additional features_
   1. **Show number of remaining medicine**
   1. **Search medicine information**
   1. **Use widget**
