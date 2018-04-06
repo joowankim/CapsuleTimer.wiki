@@ -1,0 +1,11 @@
+> # 4/6 meeting
+- decided layouts
+  - home
+  - medicine list
+  - alarm setting
+  - calendar
+  - day
+  - text memo
+  - photo memo
+  - report
+  - graph
