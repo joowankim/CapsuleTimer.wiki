@@ -16,4 +16,4 @@
 
   1. **Use widget**
       * Get input from user
-      * Visualize medicine interval
+      * Visualize taking medicine
